@@ -58,18 +58,18 @@ Each incident is rated across three dimensions, inspired by Metasploit module sc
 
 ## Models tracked
 
-The database currently covers 70+ AI models including:
+The database currently covers 90+ AI models (as of December 2026) including:
 
 | Vendor | Models |
 |---|---|
-| OpenAI | GPT-6 Astra, GPT-5.6, GPT-5.5, GPT-5.4, GPT-5, GPT-4.5, GPT-4o, GPT-4 Turbo, GPT-4, GPT-3.5 Turbo, o4-mini, o3, o1 |
-| Anthropic | Claude Fable 5, Claude Mythos 5, Claude Sonnet 4.6, Claude Opus 4.6, Claude Opus 4.5, Claude Haiku 4.5, Claude 3.5 Sonnet, Claude 3 Opus, Claude 2 |
-| Google DeepMind | Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.0 Flash, Gemini 1.5 Pro, Gemini 1.5 Flash, Bard |
-| Meta | Llama 4 Maverick, Llama 4 Scout, Llama 3.3, Llama 3.1, Llama 3, Llama 2 |
-| Mistral AI | Mistral Medium 3.5, Mistral Small 4, Mistral Large 3, Ministral 3, Devstral 2, Magistral 1.2, Codestral, Voxtral, Mistral Nemo, Mistral Large, Mixtral 8x7B, Mistral 7B |
-| xAI | Grok 4.1, Grok 4, Grok 3, Grok 2, Grok 1 |
+| OpenAI | GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Astra, GPT-5.6, GPT-5.5, GPT-5.4, GPT-5, GPT-4.5, GPT-4o, GPT-4 Turbo, GPT-4, GPT-3.5 Turbo, o4-mini, o3, o1 |
+| Anthropic | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.1, Claude Mythos 5.1, Claude Opus 5, Claude Sonnet 5, Claude Fable 5, Claude Mythos 5, Claude Opus 4.8, Claude Opus 4.7, Claude Sonnet 4.6, Claude Opus 4.6, Claude Opus 4.5, Claude Haiku 4.5, Claude 3.5 Sonnet, Claude 3 Opus, Claude 2 |
+| Google DeepMind | Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash-Lite, Gemini 3.1 Pro, Gemini 3 Pro, Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.0 Flash, Gemini 1.5 Pro, Gemini 1.5 Flash, Bard |
+| Meta | Muse Glimmer, Muse Spark, Llama 4 Maverick, Llama 4 Scout, Llama 3.3, Llama 3.1, Llama 3, Llama 2 |
+| Mistral AI | Mistral Large 4, Mistral Medium 3.5, Mistral Small 4, Mistral Large 3, Ministral 3, Devstral 2, Magistral 1.2, Codestral, Voxtral, Mistral Nemo, Mistral Large, Mixtral 8x7B, Mistral 7B |
+| xAI | Grok 4.7, Grok 4.6, Grok 4.5, Grok 4.1, Grok 4, Grok 3, Grok 2, Grok 1 |
 | Microsoft | Phi-4-reasoning, Phi-4, Phi-3, Copilot |
-| DeepSeek | DeepSeek R1, DeepSeek V3 |
+| DeepSeek | DeepSeek V4-Pro, DeepSeek V4-Flash, DeepSeek R1, DeepSeek V3 |
 | And more... | |
 
 ---
