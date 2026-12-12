@@ -72,8 +72,6 @@ The database currently covers 44+ AI models including:
 | DeepSeek | DeepSeek R1, DeepSeek V3 |
 | And more... | |
 
-New models are discovered automatically before each scraper run - the pipeline fetches vendor documentation, extracts model metadata via Claude Haiku, and adds them to the database.
-
 ---
 
 ## Attack taxonomy
