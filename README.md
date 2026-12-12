@@ -58,15 +58,15 @@ Each incident is rated across three dimensions, inspired by Metasploit module sc
 
 ## Models tracked
 
-The database currently covers 44+ AI models including:
+The database currently covers 70+ AI models including:
 
 | Vendor | Models |
 |---|---|
-| OpenAI | GPT-5.4, GPT-5, GPT-4o, GPT-4 Turbo, GPT-4, GPT-3.5 Turbo, o4-mini, o3, o1 |
-| Anthropic | Claude Sonnet 4.6, Claude Opus 4.6, Claude Opus 4.5, Claude Haiku 4.5, Claude 3.5 Sonnet, Claude 3 Opus, Claude 2 |
+| OpenAI | GPT-6 Astra, GPT-5.6, GPT-5.5, GPT-5.4, GPT-5, GPT-4.5, GPT-4o, GPT-4 Turbo, GPT-4, GPT-3.5 Turbo, o4-mini, o3, o1 |
+| Anthropic | Claude Fable 5, Claude Mythos 5, Claude Sonnet 4.6, Claude Opus 4.6, Claude Opus 4.5, Claude Haiku 4.5, Claude 3.5 Sonnet, Claude 3 Opus, Claude 2 |
 | Google DeepMind | Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.0 Flash, Gemini 1.5 Pro, Gemini 1.5 Flash, Bard |
 | Meta | Llama 4 Maverick, Llama 4 Scout, Llama 3.3, Llama 3.1, Llama 3, Llama 2 |
-| Mistral AI | Mistral Large 3, Mistral Large, Mixtral 8x7B, Mistral 7B, Codestral, Voxtral, Mistral Nemo, Mistral Medium 3, Mistral Small 3.2 |
+| Mistral AI | Mistral Medium 3.5, Mistral Small 4, Mistral Large 3, Ministral 3, Devstral 2, Magistral 1.2, Codestral, Voxtral, Mistral Nemo, Mistral Large, Mixtral 8x7B, Mistral 7B |
 | xAI | Grok 4.1, Grok 4, Grok 3, Grok 2, Grok 1 |
 | Microsoft | Phi-4-reasoning, Phi-4, Phi-3, Copilot |
 | DeepSeek | DeepSeek R1, DeepSeek V3 |
