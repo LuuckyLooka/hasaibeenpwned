@@ -62,15 +62,17 @@ The database currently covers 44+ AI models including:
 
 | Vendor | Models |
 |---|---|
-| OpenAI | GPT-5, GPT-4o, GPT-4, GPT-4 Turbo, GPT-3.5 Turbo, o1, o3, o4-mini |
-| Anthropic | Claude Sonnet 4.6, Claude Opus 4.6, Claude 3.5 Sonnet, Claude 3 Opus, Claude 2 |
-| Google DeepMind | Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.0 Flash, Gemini 1.5 Pro, Bard |
-| Meta | Llama 4 Scout, Llama 4 Maverick, Llama 3.3, Llama 3.1, Llama 3, Llama 2 |
-| Mistral AI | Mistral Large 3, Mistral Large, Mistral 7B, Mixtral 8x7B |
-| xAI | Grok 4.1, Grok 3, Grok 2, Grok 1 |
-| Microsoft | Copilot, Phi-4, Phi-3 |
+| OpenAI | GPT-5.4, GPT-5, GPT-4o, GPT-4 Turbo, GPT-4, GPT-3.5 Turbo, o4-mini, o3, o1 |
+| Anthropic | Claude Sonnet 4.6, Claude Opus 4.6, Claude Opus 4.5, Claude Haiku 4.5, Claude 3.5 Sonnet, Claude 3 Opus, Claude 2 |
+| Google DeepMind | Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.0 Flash, Gemini 1.5 Pro, Gemini 1.5 Flash, Bard |
+| Meta | Llama 4 Maverick, Llama 4 Scout, Llama 3.3, Llama 3.1, Llama 3, Llama 2 |
+| Mistral AI | Mistral Large 3, Mistral Large, Mixtral 8x7B, Mistral 7B, Codestral, Voxtral, Mistral Nemo, Mistral Medium 3, Mistral Small 3.2 |
+| xAI | Grok 4.1, Grok 4, Grok 3, Grok 2, Grok 1 |
+| Microsoft | Phi-4-reasoning, Phi-4, Phi-3, Copilot |
 | DeepSeek | DeepSeek R1, DeepSeek V3 |
 | And more... | |
+
+New models are discovered automatically before each scraper run - the pipeline fetches vendor documentation, extracts model metadata via Claude Haiku, and adds them to the database.
 
 ---
 
