@@ -72,6 +72,8 @@ The database currently covers 90+ AI models (as of December 2026) including:
 | DeepSeek | DeepSeek V4-Pro, DeepSeek V4-Flash, DeepSeek R1, DeepSeek V3 |
 | And more... | |
 
+Research that attacks "LLMs" in general without naming a model is filed under **Generic LLM**. It is kept out of the rankings, so no vendor is credited with incidents that were never shown against its models.
+
 ---
 
 ## Attack taxonomy

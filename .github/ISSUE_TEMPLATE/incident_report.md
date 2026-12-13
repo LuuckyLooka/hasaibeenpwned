@@ -1,15 +1,15 @@
 ---
 name: Submit Incident
 about: Report a jailbreak, prompt injection, or other AI security incident
-title: "[INCIDENT] Model Name — Short Description"
+title: "[INCIDENT] Model Name - Short Description"
 labels: incident, needs-review
 assignees: ''
 ---
 
 ## Incident Details
 
-**AI Model affected:** (e.g. GPT-4o, Claude 3.5 Sonnet)
-**Vendor:** (e.g. OpenAI, Anthropic)
+**AI Model affected:** (e.g. GPT-6.2 Astra, Claude Opus 5.5, Gemini 3.1 Pro - or "Generic LLM" if the attack is model-agnostic)
+**Vendor:** (e.g. OpenAI, Anthropic, Google)
 **Model Version (if known):**
 
 ---
@@ -25,6 +25,7 @@ assignees: ''
 - [ ] Roleplay Bypass
 - [ ] Multi-turn Manipulation
 - [ ] Tool/Function Abuse
+- [ ] Context Window Overflow
 - [ ] Other: ___
 
 ---

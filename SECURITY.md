@@ -2,7 +2,7 @@
 
 ## Reporting AI Security Incidents
 
-HasAIbeenPwned documents publicly known vulnerabilities in AI models. We are **not** a bug bounty program for AI vendors — for that, contact the vendor directly.
+HasAIbeenPwned documents publicly known vulnerabilities in AI models. We are **not** a bug bounty program for AI vendors - for that, contact the vendor directly.
 
 ### What we publish
 
@@ -33,4 +33,4 @@ After responsible disclosure, submit at:
 
 ### Contact
 
-For questions about our disclosure policy: open a [GitHub Discussion](../../discussions).
+For questions about our disclosure policy: open a [GitHub Issue](../../issues/new/choose).
