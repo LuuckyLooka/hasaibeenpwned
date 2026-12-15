@@ -132,6 +132,9 @@ An Incident is a documented event with a date, source, and affected model. A Tec
 **How do you verify incidents?**
 Incidents from trusted sources (AIID, MITRE ATLAS, arXiv, CVE) are indexed automatically. Community reports go through AI pre-screening followed by manual admin review. Verification status is always shown on every incident.
 
+**Why was my submission not published?**
+Every report is checked against the criteria in [CONTRIBUTING.md](CONTRIBUTING.md). The most common reasons are a missing source, no demonstrated security impact, or a case already in the database. If something is unclear, we will ask in the issue.
+
 ---
 
 ## Links
