@@ -31,6 +31,10 @@ After responsible disclosure, submit at:
 - **[hasaibeenpwned.com/submit](https://hasaibeenpwned.com/submit)**
 - Or open a [GitHub Issue](../../issues/new?template=incident_report.md)
 
+### Vulnerabilities in this website
+
+Found a security issue in HasAIbeenPwned itself? Please **do not open a public issue**. Report it privately using **[Report a vulnerability](../../security/advisories/new)** in the Security tab. We will get back to you and credit you once it is fixed, if you wish.
+
 ### Contact
 
 For questions about our disclosure policy: open a [GitHub Issue](../../issues/new/choose).
