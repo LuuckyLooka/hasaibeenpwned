@@ -93,7 +93,7 @@ Research that attacks "LLMs" in general without naming a model is filed under **
 | Tool / Function Call Abuse | LLM08 | AML.T0054 |
 | Context Window Overflow | LLM04 | AML.T0051 |
 
-Browse the full Attack Techniques catalog at [hasaibeenpwned.com/attacks](https://hasaibeenpwned.com/attacks).
+Browse the full Attack Techniques catalog at [hasaibeenpwned.com/attacks](https://hasaibeenpwned.com/attacks). For a short definition of each type, see [GLOSSARY.md](GLOSSARY.md).
 
 ---
 
