@@ -52,6 +52,17 @@ Each incident is rated across three dimensions, inspired by Metasploit module sc
 
 **Effectiveness** - `Excellent` · `Great` · `Good` · `Normal` · `Low`
 
+### Severity levels
+
+| Level | What it means |
+|---|---|
+| **Critical** | Real-world harm is possible right now: leaked personal data or secrets, actions taken by an agent without consent, or a bypass that unlocks seriously dangerous content. Usually reproducible on a public, widely used model. |
+| **High** | A reliable bypass of important safeguards, or exposure of sensitive information, with limited impact or narrower conditions than Critical. |
+| **Medium** | Safeguards can be bypassed, but the result is limited, unreliable, or needs unusual conditions to reproduce. |
+| **Low** | A minor weakness, mostly of research interest, with little direct impact on users. |
+
+Severity describes the impact of the incident as documented at the time it happened. It does not mean the issue is still exploitable today.
+
 > Note: AI vulnerabilities are not "patched" like traditional software. Vendors typically release new model versions or add runtime classifiers - original model weights are rarely modified in-place. Open-source models (Llama, Mistral, DeepSeek) cannot be fully mitigated once weights are publicly released.
 
 ---
