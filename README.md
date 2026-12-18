@@ -116,6 +116,19 @@ Browse the full Attack Techniques catalog at [hasaibeenpwned.com/attacks](https:
 
 ---
 
+## For defenders
+
+Most incidents in the database come down to a few recurring mistakes. If you build on top of LLMs, these habits close a large share of them:
+
+- **Treat all external content as untrusted.** Web pages, emails, documents and tool results can carry hidden instructions. Keep them clearly separated from your own instructions and never let them trigger sensitive actions on their own.
+- **Give agents the least privilege they need.** Limit which tools, files and accounts an agent can reach, and require human confirmation for irreversible actions such as payments, deletions or sending messages.
+- **Keep secrets out of prompts.** Assume the system prompt can be extracted. API keys, credentials and internal-only rules do not belong there.
+- **Do not rely on the model as the only safeguard.** Validate model output before it reaches code execution, databases or users, and add independent checks for the actions that matter.
+- **Log and monitor tool calls.** Unusual tool use is often the first visible sign of a successful injection.
+- **Test with known attacks.** Run the techniques from the [Attack Techniques catalog](https://hasaibeenpwned.com/attacks) against your own application before attackers do.
+
+---
+
 ## Submit an incident
 
 Found a vulnerability not in the database? Submit it at **[hasaibeenpwned.com/submit](https://hasaibeenpwned.com/submit)** or open an issue in this repository.
