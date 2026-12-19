@@ -87,6 +87,18 @@ Research that attacks "LLMs" in general without naming a model is filed under **
 
 ---
 
+## Last Standing & Hall of Endurance
+
+Not every model has a confirmed incident yet. Two views track the ones that are still holding:
+
+**Last Standing** (homepage) - the newest models with no confirmed incident in the database, one per vendor, so the list changes as new models ship. A model drops off as soon as an incident against it is verified.
+
+**Hall of Endurance** ([hasaibeenpwned.com/rankings](https://hasaibeenpwned.com/rankings)) - every model ranked by days without a confirmed incident, counted from its release date. Models that are still clean keep counting; models that were pwned show how long they lasted.
+
+"Not pwned" means only that no verified incident is recorded here yet. It is not a security rating or a guarantee - not if, but when.
+
+---
+
 ## Attack taxonomy
 
 10 attack types, mapped to OWASP LLM Top 10 and MITRE ATLAS:
