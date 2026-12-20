@@ -126,6 +126,14 @@ Browse the full Attack Techniques catalog at [hasaibeenpwned.com/attacks](https:
 
 **Technique** - a reusable attack method. How a class of attack works, with example prompts and defense recommendations. One technique can be linked to many incidents.
 
+### One finding, one incident
+
+The same attack is often described in several places: a CVE and a GitHub advisory, a paper and the blog post about it, a forum thread and a news article. The database keeps **one incident per finding**, usually the one published first, and treats later reports of the same finding as duplicates.
+
+Not everything that looks alike is a duplicate. Two different bugs in the same project, or the same class of attack found in two different tools or models, are separate incidents.
+
+Spotted a duplicate or an error in an incident? Open a [correction request](https://github.com/LuuckyLooka/hasaibeenpwned/issues/new?template=correction_request.md).
+
 ---
 
 ## For defenders
