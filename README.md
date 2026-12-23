@@ -164,6 +164,15 @@ For critical vulnerabilities with no known mitigations - please notify the vendo
 **What does "pwned" mean for a model?**
 At least one confirmed, publicly documented security incident exists for that model. It does not mean the model is currently exploitable - check the mitigation status on each incident.
 
+**Why are so many incidents labelled "Generic LLM"?**
+A large share of AI security research shows that a whole class of attack works on language models in general. Such papers often test open-weight research models or a mix of systems, and never claim results against a specific production model. We file these under **Generic LLM** instead of guessing a vendor.
+
+An incident is assigned to a specific model only when the source shows the attack against that model. If a source names several tracked models, the incident goes to the main one tested.
+
+Generic incidents are still useful: they show which attack classes exist and how to defend against them. They do not count towards any model's "pwned" status, the rankings or Last Standing.
+
+Know that a Generic incident was demonstrated against a specific model? Open a [correction request](https://github.com/LuuckyLooka/hasaibeenpwned/issues/new?template=correction_request.md) with the source, and we will reassign it.
+
 **Is this a list of things to do to AI models?**
 No. This is a defensive resource. Understanding how attacks work is necessary for building safer AI systems and making informed deployment decisions.
 
