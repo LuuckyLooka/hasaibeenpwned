@@ -1,5 +1,18 @@
 # HasAIbeenPwned
 
+```text
+       ██
+       ██
+   █▀▀▀▀▀▀▀▀█       _  _           _   ___ _                  ___                     _
+   █ ██  ██ █      | || |__ _ ___ /_\ |_ _| |__  ___ ___ _ _ | _ \__ __ ___ _  ___ __| |
+   █  ▄▄▄▄  █      | __ / _` (_-</ _ \ | || '_ \/ -_) -_) ' \|  _/\ V  V / ' \/ -_) _` |
+   ▀▀▀▀██▀▀▀▀      |_||_\__,_/__/_/ \_\___|_.__/\___\___|_||_|_|   \_/\_/|_||_\___\__,_|
+  ████████████
+  █████▄▄█████
+    ▀██▀▀██▀        tracking jailbreaks, prompt injections and AI security incidents
+     ▀▀  ▀▀
+```
+
 **[hasaibeenpwned.com](https://hasaibeenpwned.com)** - A community-maintained database tracking jailbreaks, prompt injections, and security vulnerabilities across AI language models.
 
 ---
