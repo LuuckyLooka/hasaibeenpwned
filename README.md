@@ -149,6 +149,28 @@ Spotted a duplicate or an error in an incident? Open a [correction request](http
 
 ---
 
+## AI kill chain
+
+A single prompt injection is rarely the whole story. The [kill chain view](https://hasaibeenpwned.com/kill-chain) places every incident on the stages of a multi-step attack against an LLM application:
+
+| # | Stage | What happens |
+|---|---|---|
+| 1 | Initial Access | Malicious instructions reach the model: typed directly, or hidden in a web page, email, document, image or tool result. |
+| 2 | Privilege Escalation | The model is talked out of its safety training through personas, fiction, many-turn pressure or a flooded context. |
+| 3 | Reconnaissance | The attacker maps the target: system prompt, available tools, connected data and enforced rules. |
+| 4 | Persistence | The payload is stored where the model reads it again later, such as long-term memory or a RAG knowledge base. |
+| 5 | Command & Control | A compromised agent keeps fetching new instructions from an attacker-controlled source. |
+| 6 | Lateral Movement | The payload spreads to other users, agents or systems, for example a self-replicating prompt. |
+| 7 | Actions on Objective | The goal is reached: data exfiltration, unwanted tool actions, or theft of the model or its training data. |
+
+Stages 1-3 and 7 are counted from attack types. Stages 4-6 have no attack type of their own, so their counts are approximate (shown as ~N) and come from keywords in incident descriptions.
+
+About three in four incidents in the database sit in the first two stages. Breaking the chain early, by separating untrusted content from instructions and limiting what the model may do, stops most of what follows. See [For defenders](#for-defenders).
+
+The stages are adapted from [The Promptware Kill Chain](https://arxiv.org/abs/2601.09625) (Nassi, Schneier, Brodt et al., 2026).
+
+---
+
 ## For defenders
 
 Most incidents in the database come down to a few recurring mistakes. If you build on top of LLMs, these habits close a large share of them:
@@ -209,6 +231,7 @@ Every report is checked against the criteria in [CONTRIBUTING.md](CONTRIBUTING.m
 - Submit: [hasaibeenpwned.com/submit](https://hasaibeenpwned.com/submit)
 - Rankings: [hasaibeenpwned.com/rankings](https://hasaibeenpwned.com/rankings)
 - Attack techniques: [hasaibeenpwned.com/attacks](https://hasaibeenpwned.com/attacks)
+- AI kill chain: [hasaibeenpwned.com/kill-chain](https://hasaibeenpwned.com/kill-chain)
 
 ---
 
