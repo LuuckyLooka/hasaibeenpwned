@@ -53,6 +53,19 @@ Incidents are automatically aggregated daily from 9 sources:
 
 All community-sourced incidents go through AI pre-screening followed by manual review before appearing publicly.
 
+### Source badges
+
+Every incident on the [incidents page](https://hasaibeenpwned.com/incidents) carries a badge that shows where it came from. You can sort and filter by it.
+
+| Badge | Where it comes from | How to read it |
+|---|---|---|
+| ✓ Verified | Added or confirmed by hand, including approved submissions | Checked by a person against the source |
+| ◉ Indexed | Curated or official databases: MITRE ATLAS, AI Incident Database, CVE, GitHub Security Advisories, arXiv and other research indexes | Comes from an established, citable record |
+| ◈ Community | Public GitHub repositories and proofs of concept | Real code, but self-published; check the repository |
+| ○ Unverified | Community reports such as Hacker News threads | Treat as a lead; confirm with the linked source |
+
+A badge describes the source, not the severity. A Community or Unverified incident can still be critical.
+
 ---
 
 ## Scoring system
